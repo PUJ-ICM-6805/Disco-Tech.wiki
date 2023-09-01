@@ -2,4 +2,4 @@
 ## Desarrollado por Scalae
 - Santiago Castro
 - Laura Ovalle
-- Maria Pau
+- Maria Pau (la de europa)
