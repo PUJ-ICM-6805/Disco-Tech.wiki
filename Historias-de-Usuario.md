@@ -7,6 +7,7 @@
 * Realizar reserva
 * Recibir boletas
 * Visualizar lista de lugares
+* Reservar discoteca
 
 ***
 
