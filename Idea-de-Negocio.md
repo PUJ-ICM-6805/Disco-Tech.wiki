@@ -35,7 +35,6 @@ Nosotros, los disco-technicians somos el equipo ideal porque nos apasiona la tec
 
 **¡Reserva tu noche, vive la fiesta! DISCO - TEC**
 
-
 ***
 ## MODELO LEAN CANVAS
 
