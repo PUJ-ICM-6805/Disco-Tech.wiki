@@ -1,5 +1,5 @@
 # Diagrama de Clases
-![Diagrama de clases movil](https://github.com/PUJ-ICM-6805/Disco-Tech/assets/124191750/05a3b1b5-5b38-49ab-bd4f-d92ccf3111e8)
+![image](https://github.com/PUJ-ICM-6805/Disco-Tech/assets/93059205/a994a9f0-d432-4f68-83a7-3521826dc29a)
 
 # Mapa de Historias de Usuario
 ![image](https://github.com/PUJ-ICM-6805/Disco-Tech/assets/93059205/e5c8a48f-cdb8-4839-8993-8ad9d9514021)
